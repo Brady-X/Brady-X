@@ -1,4 +1,10 @@
-## Hi there 👋
+#A STEP in Program. TRY CHANGING.
+## Pre-training & Post-training Intefrence
+## AI Coding Complex Structure
+## Business & Industry Agentic
+## 🌏
+
+<!-- ## Hi there 👋-->
 
 <!--
 **Brady-X/Brady-X** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
